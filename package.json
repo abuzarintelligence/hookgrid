@@ -1,0 +1,31 @@
+{
+  "name": "youtube-research-watcher-mcp",
+  "version": "1.0.0",
+  "description": "Full-featured YouTube Research (VidIQ/TubeBuddy parity) & Async Video Watcher MCP Server (100% free local tools, zero paid APIs, zero internal LLMs)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "mcp": "node src/server.js",
+    "start": "node src/server.js",
+    "test": "node tests/run_all_tests.js"
+  },
+  "keywords": [
+    "mcp",
+    "youtube",
+    "vidiq",
+    "tubebuddy",
+    "yt-dlp",
+    "faster-whisper",
+    "video-analysis",
+    "ngrok"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ngrok/ngrok": "^1.4.0",
+    "dotenv": "^16.4.5",
+    "youtubei.js": "^10.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

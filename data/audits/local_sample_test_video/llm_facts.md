@@ -1,0 +1,1 @@
+- **Hook**: Strong color contrast cut at 00:03.00 synced with sub-bass boom.

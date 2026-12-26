@@ -1,0 +1,217 @@
+{
+  "video_id": "local_sample_test_video",
+  "url": "",
+  "local_path": "G:\\projects\\mcps\\hookgrid\\youtube-research-watcher-mcp\\tests\\sample_test_video.mp4",
+  "title": "sample_test_video.mp4",
+  "video_info": {
+    "duration_sec": 10.0,
+    "width": 640,
+    "height": 360,
+    "fps": 30.0,
+    "has_audio": true,
+    "audio_sample_rate": 44100
+  },
+  "audio_analysis": {
+    "summary": {
+      "overall_rms_dbfs": -25.1,
+      "dynamic_range_db": 39.6,
+      "pitch_hz_mean": 198.3,
+      "pitch_hz_std": 60.2,
+      "vocal_expressiveness": "high",
+      "sfx_events_count": 4
+    },
+    "contours_2s": [
+      {
+        "start_sec": 0.0,
+        "end_sec": 2.0,
+        "rms_dbfs": -14.9,
+        "peak_dbfs": -11.5,
+        "pitch_hz_mean": 180.6,
+        "energy_label": "loud/intense"
+      },
+      {
+        "start_sec": 2.0,
+        "end_sec": 4.0,
+        "rms_dbfs": -16.3,
+        "peak_dbfs": -9.6,
+        "pitch_hz_mean": 189.8,
+        "energy_label": "moderate"
+      },
+      {
+        "start_sec": 4.0,
+        "end_sec": 6.0,
+        "rms_dbfs": -20.3,
+        "peak_dbfs": -16.0,
+        "pitch_hz_mean": 261.4,
+        "energy_label": "moderate"
+      },
+      {
+        "start_sec": 6.0,
+        "end_sec": 8.0,
+        "rms_dbfs": -19.6,
+        "peak_dbfs": -5.8,
+        "pitch_hz_mean": 161.2,
+        "energy_label": "moderate"
+      },
+      {
+        "start_sec": 8.0,
+        "end_sec": 10.0,
+        "rms_dbfs": -54.5,
+        "peak_dbfs": -21.2,
+        "pitch_hz_mean": null,
+        "energy_label": "silent/pause"
+      }
+    ],
+    "sfx_events": [
+      {
+        "timestamp_sec": 3.0,
+        "timestamp": "00:03.00",
+        "frame_index": 90,
+        "sfx_type": "impact_or_boom",
+        "intensity": 5.25,
+        "nearest_sampled_frame": 2
+      },
+      {
+        "timestamp_sec": 3.3,
+        "timestamp": "00:03.30",
+        "frame_index": 99,
+        "sfx_type": "whoosh_or_swell",
+        "intensity": 1.7,
+        "nearest_sampled_frame": 2
+      },
+      {
+        "timestamp_sec": 6.0,
+        "timestamp": "00:06.00",
+        "frame_index": 180,
+        "sfx_type": "whoosh_or_swell",
+        "intensity": 4.31,
+        "nearest_sampled_frame": 4
+      },
+      {
+        "timestamp_sec": 6.0,
+        "timestamp": "00:06.00",
+        "frame_index": 180,
+        "sfx_type": "high_transient_click_or_zing",
+        "intensity": 4.62,
+        "nearest_sampled_frame": 4
+      }
+    ]
+  },
+  "transcription": {
+    "engine": "faster-whisper (small, int8, vad_filter=True)",
+    "language": "en",
+    "segment_count": 0,
+    "total_words": 0,
+    "segments": []
+  },
+  "visual_analysis": {
+    "frames_extracted": 7,
+    "scene_cuts_count": 2,
+    "scene_cuts": [
+      {
+        "timestamp_sec": 3.0,
+        "timestamp": "00:03.00",
+        "frame_index": 90,
+        "similarity_score": -0.004
+      },
+      {
+        "timestamp_sec": 6.0,
+        "timestamp": "00:06.00",
+        "frame_index": 180,
+        "similarity_score": -0.004
+      }
+    ],
+    "contact_sheets": [
+      "G:\\projects\\mcps\\hookgrid\\youtube-research-watcher-mcp\\data\\audits\\local_sample_test_video\\contact_sheet_1.jpg"
+    ],
+    "workers_used": 4,
+    "frames_sample": [
+      {
+        "sample_idx": 0,
+        "timestamp_sec": 0.0,
+        "timestamp": "00:00.00",
+        "frame_index": 0,
+        "brightness": 58.0,
+        "contrast": 0.0,
+        "dominant_hex": "#1d3a88",
+        "scene_similarity": 1.0,
+        "is_scene_cut": true
+      },
+      {
+        "sample_idx": 1,
+        "timestamp_sec": 1.5,
+        "timestamp": "00:01.50",
+        "frame_index": 45,
+        "brightness": 58.0,
+        "contrast": 0.0,
+        "dominant_hex": "#1d3a88",
+        "scene_similarity": 1.0,
+        "is_scene_cut": false
+      },
+      {
+        "sample_idx": 2,
+        "timestamp_sec": 3.0,
+        "timestamp": "00:03.00",
+        "frame_index": 90,
+        "brightness": 65.0,
+        "contrast": 0.0,
+        "dominant_hex": "#981c1a",
+        "scene_similarity": -0.004,
+        "is_scene_cut": true,
+        "sfx_badges": [
+          "impact_or_boom",
+          "whoosh_or_swell"
+        ]
+      },
+      {
+        "sample_idx": 3,
+        "timestamp_sec": 4.5,
+        "timestamp": "00:04.50",
+        "frame_index": 135,
+        "brightness": 65.0,
+        "contrast": 0.0,
+        "dominant_hex": "#981c1a",
+        "scene_similarity": 1.0,
+        "is_scene_cut": false
+      },
+      {
+        "sample_idx": 4,
+        "timestamp_sec": 6.0,
+        "timestamp": "00:06.00",
+        "frame_index": 180,
+        "brightness": 65.0,
+        "contrast": 0.0,
+        "dominant_hex": "#055f45",
+        "scene_similarity": -0.004,
+        "is_scene_cut": true,
+        "sfx_badges": [
+          "whoosh_or_swell",
+          "high_transient_click_or_zing"
+        ]
+      },
+      {
+        "sample_idx": 5,
+        "timestamp_sec": 7.5,
+        "timestamp": "00:07.50",
+        "frame_index": 225,
+        "brightness": 65.0,
+        "contrast": 0.0,
+        "dominant_hex": "#055f45",
+        "scene_similarity": 1.0,
+        "is_scene_cut": false
+      },
+      {
+        "sample_idx": 6,
+        "timestamp_sec": 9.0,
+        "timestamp": "00:09.00",
+        "frame_index": 270,
+        "brightness": 65.0,
+        "contrast": 0.0,
+        "dominant_hex": "#055f45",
+        "scene_similarity": 1.0,
+        "is_scene_cut": false
+      }
+    ]
+  },
+  "facts_path": "G:\\projects\\mcps\\hookgrid\\youtube-research-watcher-mcp\\data\\audits\\local_sample_test_video\\facts.md"
+}
